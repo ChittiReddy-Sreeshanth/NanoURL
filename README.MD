@@ -142,26 +142,6 @@ NanoURL-master/
 - Docker & Docker Compose
 - Node.js v16+ (for local testing)
 
-### 🛠️ Quick Start
-1. **Clone & Navigate:**
-   ```bash
-   git clone https://github.com/Sanjanadharanikota/NanoURL-master.git
-   cd NanoURL-master
-   ```
-
-2. **Environment Setup:**
-   Create a `.env` file:
-   ```env
-   REACT_APP_MONGODB_URI="mongodb://host.docker.internal:27017/shorturl"
-   REACT_APP_REDIS_PORT=6379
-   REACT_APP_REDIS_HOST=redis-server
-   ```
-
-3. **Deploy with Docker:**
-   ```bash
-   docker-compose up --build
-   ```
-
 ---
 
 ## 🌐 API Documentation
@@ -239,9 +219,9 @@ Contributions are what make the open-source community such an amazing place to l
 
 ## 🧑‍💻 Author
 
-**Sanjana Dharanikota**
-- [GitHub](https://github.com/Sanjanadharanikota)
-- [LinkedIn](https://www.linkedin.com/in/sanjanadharanikota/)
+**Sreeshanth Reddy**
+- [GitHub](https://github.com/ChittiReddy-Sreeshanth)
+
 
 ## 📝 License
 
